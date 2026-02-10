@@ -1,0 +1,49 @@
+# ============================================
+# Only track backend/ and frontend/ directories
+# ============================================
+
+# Ignore everything in root by default
+/*
+
+# Track these root files
+!.gitignore
+!README.md
+!.mcp.json
+
+# Track project directories
+!backend/
+!frontend/
+
+# ============================================
+# Python (backend)
+# ============================================
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.egg-info/
+backend/.venv/
+backend/.env
+
+# ============================================
+# Node.js / Next.js (frontend)
+# ============================================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env
+frontend/.vercel
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ============================================
+# OS / IDE
+# ============================================
+.DS_Store
+**/.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
